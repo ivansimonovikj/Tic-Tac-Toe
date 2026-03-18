@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Player VS Computer</title>
+    <link rel="stylesheet" href="Styles/PvC.css" />
+  </head>
+  <body>
+    <div id="containerBig">
+      <div id="player">
+        <div id="nicknameP1" class="nicknames">
+          <p class="emoji">🧑🏻</p>
+          <input type="text" placeholder="Player's Nickname" id="first" />
+          <br />
+          <button id="btn1" class="btnNickname">submit</button>
+        </div>
+
+        <p id="choiceText">You Want to Play As:</p>
+
+        <div id="playerChoice">
+          <button id="btnX">X</button>
+          <button id="btnO">O</button>
+        </div>
+      </div>
+
+      <div id="containerGame">
+        <p id="currentPlayer"></p>
+
+        <div id="containerBoard">
+          <div class="rows" id="topRow">
+            <div class="fields" id="one" num="1"></div>
+            <div class="fields" id="two" num="2"></div>
+            <div class="fields" id="three" num="3"></div>
+          </div>
+
+          <div class="rows" id="middleRow">
+            <div class="fields" id="four"></div>
+            <div class="fields" id="five"></div>
+            <div class="fields" id="six"></div>
+          </div>
+
+          <div class="rows" id="bottomRow">
+            <div class="fields" id="seven"></div>
+            <div class="fields" id="eight"></div>
+            <div class="fields" id="nine"></div>
+          </div>
+        </div>
+
+        <div id="scoreboard"></div>
+      </div>
+
+      <div id="nicknameP2" class="nicknames">
+        <p class="emoji">🖥️</p>
+        <input type="text" placeholder="CPU" id="second" readonly /><br />
+      </div>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="Scripts/PvC.js"></script>
+  </body>
+</html>

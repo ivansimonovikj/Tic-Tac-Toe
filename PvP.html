@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Player VS Player</title>
+    <link rel="stylesheet" href="Styles/PvP.css" />
+  </head>
+  <body>
+    <div id="containerBig">
+      <div id="nicknameP1" class="nicknames">
+        <p class="emoji">🧑🏻</p>
+        <input type="text" placeholder="X Nickname" id="first" /> <br />
+        <button id="btn1" class="btnNickname">submit</button>
+      </div>
+
+      <div id="containerGame">
+        <p id="currentPlayer"></p>
+
+        <div id="containerBoard">
+          <div class="rows" id="topRow">
+            <div class="fields" id="one"></div>
+            <div class="fields" id="two"></div>
+            <div class="fields" id="three"></div>
+          </div>
+
+          <div class="rows" id="middleRow">
+            <div class="fields" id="four"></div>
+            <div class="fields" id="five"></div>
+            <div class="fields" id="six"></div>
+          </div>
+
+          <div class="rows" id="bottomRow">
+            <div class="fields" id="seven"></div>
+            <div class="fields" id="eigth"></div>
+            <div class="fields" id="nine"></div>
+          </div>
+        </div>
+
+        <div id="scoreboard"></div>
+      </div>
+
+      <div id="nicknameP2" class="nicknames">
+        <p class="emoji">🧑🏻</p>
+        <input type="text" placeholder="O Nickname" id="second" /> <br />
+        <button id="btn2" class="btnNickname">submit</button>
+      </div>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="Scripts/PvP.js"></script>
+  </body>
+</html>
